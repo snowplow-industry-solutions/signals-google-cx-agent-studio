@@ -11,7 +11,13 @@ updates:
     directory: /terraform
     schedule:
       interval: monthly
+    # Temporary hold on HashiCorp updates (HCSEC-2026-64). Remove once HashiCorp closes the advisory.
+    ignore:
+      - dependency-name: "hashicorp/*"
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: monthly
+    # Temporary hold on HashiCorp updates (HCSEC-2026-64). Remove once HashiCorp closes the advisory.
+    ignore:
+      - dependency-name: "hashicorp/*"
